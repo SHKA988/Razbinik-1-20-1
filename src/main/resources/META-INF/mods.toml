@@ -1,0 +1,37 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="pillagerraids"
+version="1.0.0"
+displayName="Pillager Gun Raids"
+description='''Every 7 in-game days, a squad of 7-15 surface Pillagers armed with TaCZ pistols, SMGs, and rifles attacks the player, with warning chat messages beforehand. Pillagers have 18 hearts, fight zombies, convert into zombies on death by zombies, never drop guns, and drop matching ammo (3%) and food (5%).'''
+
+[[dependencies.pillagerraids]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.pillagerraids]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.pillagerraids]]
+    modId="tacz"
+    mandatory=true
+    versionRange="[1.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.pillagerraids]]
+    modId="zombieoverhaul"
+    mandatory=false
+    versionRange="[1.0.0,)"
+    ordering="NONE"
+    side="BOTH"
